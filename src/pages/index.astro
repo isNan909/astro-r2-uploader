@@ -1,0 +1,11 @@
+---
+export const prerender = false;
+
+import {ImageUploader} from '@/components/ImageUploader';
+import Layout from '@/layouts/Layout.astro';
+
+---
+
+<Layout>
+    <ImageUploader client:load />
+</Layout>
